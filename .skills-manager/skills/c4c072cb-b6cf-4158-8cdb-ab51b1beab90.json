@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c4c072cb-b6cf-4158-8cdb-ab51b1beab90",
+  "path": "sandbox-stable",
+  "path_key": "sandbox-stable",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

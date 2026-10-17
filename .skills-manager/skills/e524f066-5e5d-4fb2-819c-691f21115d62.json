@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e524f066-5e5d-4fb2-819c-691f21115d62",
+  "path": "web-design-guidelines",
+  "path_key": "web-design-guidelines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

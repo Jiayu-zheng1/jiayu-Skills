@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74c1f2ae-7f95-405d-affb-416020531adf",
+  "path": "cloudflare-email-service",
+  "path_key": "cloudflare-email-service",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3db02c64-180a-4857-9a90-698e70fa17a0",
+  "path": "wrangler",
+  "path_key": "wrangler",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

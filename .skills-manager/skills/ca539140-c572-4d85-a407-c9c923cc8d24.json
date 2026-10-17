@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca539140-c572-4d85-a407-c9c923cc8d24",
+  "path": "domain-modeling",
+  "path_key": "domain-modeling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

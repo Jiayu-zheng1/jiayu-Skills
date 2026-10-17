@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cf4360fc-52ea-41f0-8e35-899d04df774e",
+  "path": "template-skill",
+  "path_key": "template-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

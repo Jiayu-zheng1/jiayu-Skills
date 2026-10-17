@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "45545b2c-e3f9-4f2b-b4eb-c761f670089c",
+  "path": "internal-comms",
+  "path_key": "internal-comms",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

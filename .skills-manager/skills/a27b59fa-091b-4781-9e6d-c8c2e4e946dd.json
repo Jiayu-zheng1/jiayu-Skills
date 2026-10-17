@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a27b59fa-091b-4781-9e6d-c8c2e4e946dd",
+  "path": "diagnose",
+  "path_key": "diagnose",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

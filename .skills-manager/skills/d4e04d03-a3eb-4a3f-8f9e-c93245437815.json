@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4e04d03-a3eb-4a3f-8f9e-c93245437815",
+  "path": "agents-sdk",
+  "path_key": "agents-sdk",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

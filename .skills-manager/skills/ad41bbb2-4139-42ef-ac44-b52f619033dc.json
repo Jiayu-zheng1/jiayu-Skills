@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad41bbb2-4139-42ef-ac44-b52f619033dc",
+  "path": "macos-design-guidelines",
+  "path_key": "macos-design-guidelines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

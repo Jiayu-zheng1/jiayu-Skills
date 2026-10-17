@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3532f128-0d61-4b68-adfa-ad5b8d9b4749",
+  "path": "slack-gif-creator",
+  "path_key": "slack-gif-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "77144ce0-9016-45ac-893f-4f372dc67a73",
+  "path": "web-perf",
+  "path_key": "web-perf",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

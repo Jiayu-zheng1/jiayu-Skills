@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "17306afb-296e-4972-abeb-1db3ef42edc1",
+  "path": "pdf",
+  "path_key": "pdf",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

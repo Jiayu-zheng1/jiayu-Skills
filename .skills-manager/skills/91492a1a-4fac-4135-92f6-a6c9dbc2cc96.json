@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91492a1a-4fac-4135-92f6-a6c9dbc2cc96",
+  "path": "workers-best-practices",
+  "path_key": "workers-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

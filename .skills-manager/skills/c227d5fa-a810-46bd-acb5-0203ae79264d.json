@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c227d5fa-a810-46bd-acb5-0203ae79264d",
+  "path": "item-check-report",
+  "path_key": "item-check-report",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2cf33ee-c8a9-495c-88d8-c70de421e72e",
+  "path": "wayfinder",
+  "path_key": "wayfinder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5f6c1163-3121-4625-8f54-072bf3abbc68",
+  "path": "canvas-design",
+  "path_key": "canvas-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

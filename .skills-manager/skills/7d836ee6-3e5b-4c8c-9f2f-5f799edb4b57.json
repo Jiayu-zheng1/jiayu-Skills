@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7d836ee6-3e5b-4c8c-9f2f-5f799edb4b57",
+  "path": "find-skills",
+  "path_key": "find-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
